@@ -17,4 +17,8 @@ PLC X20CP0483 vyhľadajte manuálne alebo si pomôžte filtrom, v tomto prípade
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-6.png" width="700">
 
+Ak v tomto kroku zlyhá "Next" a AS vypíše problém s chýbajúcou runtime verziou, je potrebné zrušiť vytváranie projektu a prv nainštalovať správny runtime. Zrušte pomocou Cancel vytváranie aktuálneho projektu a v hornej ponuke zvoľte Upgrades...
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-1.png" width="250">
+
 
