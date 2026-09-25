@@ -2,6 +2,6 @@
 
 ## New project
 Otvorte Automation Studio a vľavom hornom rohu vyberte New Project...
-![New Project...](obr-1.png)
+![New Project...](zakladny-kurz-images/obr-1.png)
 
 
