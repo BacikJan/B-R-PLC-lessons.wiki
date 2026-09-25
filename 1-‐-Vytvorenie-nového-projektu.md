@@ -9,4 +9,8 @@ Následne zvoľte názov projektu a cestu kam ho chcete uložiť
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-4.png" width="700">
 
+V ďalšom kroku sa vytvára konkrétna hardvérová konfigurácia, v tomto prípade ju nazveme PLCv1 a bude obsahovať riadiace PLC X20CP0483.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-5.png" width="700">
+
 
