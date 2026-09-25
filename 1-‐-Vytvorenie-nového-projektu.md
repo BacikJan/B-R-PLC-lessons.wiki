@@ -21,4 +21,14 @@ Ak v tomto kroku zlyhá "Next" a AS vypíše problém s chýbajúcou runtime ver
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-1.png" width="450">
 
+Jednotlivé verzie runtimes sa nachádzajú v záložke Automation Runtimes. Pomocou filtra alebo manuálne nájdite X20CP04xx runtime a následne ho nainštalujte.
 
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-2.png" width="700">
+
+Po inštalácia sa môžete vrátiť k vytvorenie projektu a v kroku výberu controllera by sa už error s chýbajúcim runtime nemal zobraziť. Z ponuky Bus module zvoľte X20BB52 a pokračujte tlačidlom Finish.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-7.png" width="700">
+
+Následne sa projekt vytvorí a uvidíte základné rozloženie pracovného okna s novým projektom.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-8.png" width="700">
