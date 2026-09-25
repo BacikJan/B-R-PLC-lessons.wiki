@@ -13,4 +13,8 @@ V ďalšom kroku sa vytvára konkrétna hardvérová konfigurácia, v tomto prí
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-5.png" width="700">
 
+PLC X20CP0483 vyhľadajte manuálne alebo si pomôžte filtrom, v tomto prípade je použitý filter s vyhľadávaním textu 83.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-6.png" width="700">
+
 
