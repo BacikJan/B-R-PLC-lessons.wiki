@@ -32,3 +32,14 @@ Po inštalácia sa môžete vrátiť k vytvorenie projektu a v kroku výberu con
 Následne sa projekt vytvorí a uvidíte základné rozloženie pracovného okna s novým projektom.
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-8.png" width="1000">
+
+## Logical vs Configuration vs Physical view
+
+Tieto 3 základné karty slúžia na správu jednotlivých logických celkov projektu.
+* Physical view reprezentujue hardvérovú štruktúru PLC, jeho interných periférii a pripojených vstupno-výstupných zariadení.
+* Logical view reprezentuje štruktúru všetkých softvérových knižníc, programov a vizualizácii vytvorených v rámci projektu.
+* Configuration view slúži na správu rôznych hardvérových konfigurácii v rámci jedného projektu.
+
+## Nastavenie komunikácie
+
+
