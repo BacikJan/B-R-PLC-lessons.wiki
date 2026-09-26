@@ -64,7 +64,7 @@ Existujú 2 spôsoby ako pridať hardvérový komponent do nášho projektu. V p
 
 Ak sme kartu správne priradili, objaví sa hierarchicky na zbernici X2X.
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-13.png" width="1000">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-13.png" width="300">
 
 Druhý spôsob je využiť Configuration View a súbor Hardware.hwl, na ktorý keď klikneme, otvorí sa nám okno s grafickou reprezentáciu nášho hardvéru. 
 
