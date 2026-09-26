@@ -55,3 +55,21 @@ Ak máme PC a PLC prepojené priamo, čo je aj prípad zapojenia PLC v laborató
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-11.png" width="1000">
 
 Uložíme zmeny a pokračujeme pridaním vstupno-výstupných kariet.
+
+## Vstupno-výstupné karty
+
+Existujú 2 spôsoby ako pridať hardvérový komponent do nášho projektu. V prvom spôsobe ostávame na karte Physical view a vpravo, na karte Toolbox, zadáme do vyhľadávacieho formuláru názov komponentu, ktorý hľadáme. V tomto prípade hľadáme vstupnú kartu X20DI8371, preto sme do vyhľadávania zadali časť jej názvu. Ak máme komponent vylistovaný, stačí ho chytiť a systémom drag and drop presunúť pod X2X zbernicu na karte Physical view. 
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-12.png" width="1000">
+
+Ak sme kartu správne priradili, objaví sa hierarchicky na zbernici X2X.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-13.png" width="1000">
+
+Druhý spôsob je využiť Configuration View a súbor Hardware.hwl, na ktorý keď klikneme, otvorí sa nám okno s grafickou reprezentáciu nášho hardvéru. 
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-14.png" width="1000">
+
+Rovnako ako v prvom kroku si vyhľadáme kartu, ktorú chceme pridať, a znova systémom drag and drop ju pripneme k PLC na miesto, kde sa aj fyzicky nachádza.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-15.png" width="1000">
