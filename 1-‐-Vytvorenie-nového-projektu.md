@@ -42,4 +42,6 @@ Tieto 3 základné karty slúžia na správu jednotlivých logických celkov pro
 
 ## Nastavenie komunikácie
 
+Prvým krokom po vytvorení nového projektu je správne nastaviť komunikačné rozhranie PLC. Toto nastavenie sa vykonáva pomocou Physical view. V hardvérovom strome vyberiem ETH - ettherne a zvolíme Configuration.
 
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-9.png" width="500">
