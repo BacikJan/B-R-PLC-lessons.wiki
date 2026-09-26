@@ -44,7 +44,7 @@ Tieto 3 základné karty slúžia na správu jednotlivých logických celkov pro
 
 Prvým krokom po vytvorení nového projektu je správne nastaviť komunikačné rozhranie PLC. Toto nastavenie sa vykonáva pomocou Physical view. V hardvérovom strome vyberiem ETH - ettherne a zvolíme Configuration. 
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-9.png" width="500">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-9.png" width="300">
 
 V prípade ak máme PLC prepojené s PC pomocou routera, defaultnu možnosť "get IP address from DHCP server" nemeníme. Router pridelí PLC IP adresu automaticky.
 
