@@ -73,3 +73,7 @@ Druhý spôsob je využiť Configuration View a súbor Hardware.hwl, na ktorý k
 Rovnako ako v prvom kroku si vyhľadáme kartu, ktorú chceme pridať, a znova systémom drag and drop ju pripneme k PLC na miesto, kde sa aj fyzicky nachádza.
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-15.png" width="1000">
+
+Priradenie karty pod X2X zbernicu si môžeme skontrolovať opätovne vo Physical View.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-16.png" width="300">
