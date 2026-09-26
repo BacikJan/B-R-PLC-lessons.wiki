@@ -42,6 +42,16 @@ Tieto 3 základné karty slúžia na správu jednotlivých logických celkov pro
 
 ## Nastavenie komunikácie
 
-Prvým krokom po vytvorení nového projektu je správne nastaviť komunikačné rozhranie PLC. Toto nastavenie sa vykonáva pomocou Physical view. V hardvérovom strome vyberiem ETH - ettherne a zvolíme Configuration.
+Prvým krokom po vytvorení nového projektu je správne nastaviť komunikačné rozhranie PLC. Toto nastavenie sa vykonáva pomocou Physical view. V hardvérovom strome vyberiem ETH - ettherne a zvolíme Configuration. 
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-9.png" width="500">
+
+V prípade ak máme PLC prepojené s PC pomocou routera, defaultnu možnosť "get IP address from DHCP server" nemeníme. Router pridelí PLC IP adresu automaticky.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-10.png" width="1000">
+
+Ak máme PC a PLC prepojené priamo, čo je aj prípad zapojenia PLC v laboratóriu, zvolíme možnosť "enter IP address manually". Dôležité je poznať nastavenia ethernetovej karty priamo v PC. V laboratóriu je sieť počítača nastavená ako 10.10.10.0 s maskou 255.255.255.0. PC má pridelenú adresu 10.10.10.10, pre PLC volíme adresu 10.10.10.11.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-11.png" width="1000">
+
+Uložíme zmeny a pokračujeme pridaním vstupno-výstupných kariet.
