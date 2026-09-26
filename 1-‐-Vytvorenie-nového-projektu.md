@@ -77,3 +77,27 @@ Rovnako ako v prvom kroku si vyhľadáme kartu, ktorú chceme pridať, a znova s
 Priradenie karty pod X2X zbernicu si môžeme skontrolovať opätovne vo Physical View.
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-16.png" width="300">
+
+## Vytvorenie alternatívnej hardvérovej konfigurácie
+
+Nakoľko sa v laboratóriu nachádzajú dva rôzne konfigurácie PLC a vstupno-výstupných kariet, v tomto kroku si projekt rozšírime o druhú alternatívnu konfiguráciu. Na to využijeme okno Configuration view, ktoré už poznáme z predchádzajúceho kroku. Ako si môžeme všimnúť, keď sme kliknutí v Configuration view, v Toolbox-e sa nachádza iba jedna jediná položka a to Configuration. Systémom drag and drop ju presunieme do záložky Configuration view.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-17.png" width="1000">
+
+Akonáhle položku Configuration presunieme, otvorí sa nám okno ako pri zakladaní nového projektu. V tomto prípade nazveme novú konfiguráciu PLCv2 a podľa predošlého postupu si zvolíme rovnaký typ PLC a príslušného Bus-u.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-18.png" width="700">
+
+Po výbere PLC sa vytvorí nová konfigurácia s rovnakým PLC, ale prázdna, ako keď sme vytvorili prvú konfiguráciu v rámci nového projektu. Táto nová prázdna konfigurácia je samostatná entita, ktorá nesúvisí s predošlou konfiguráciu a všetko si pre túto konfiguráciu musíme samostatne nastaviť.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-19.png" width="1000">
+
+Čo sa týka komunikácie, rovnako v nastavení ethernetu nastavíme pevnú adresu 10.10.10.11. Táto nová konfigurácia sa bude líšiť iba vstupno-výstupnou kartou, ktorá je v tomto prípade X20DMF320. 
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-20.png" width="1000">
+
+Rovnakým postupom drag and drop ju priradíme k X2X zbernici.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-21.png" width="700">
+
+Medzi jednotlivými konfigurácii sa mi vieme prepínať pomocou dvoj-kliku v záložke Configuration View. Vždy môže byť v projekte aktívna iba jedna jediná konfigurácia.
