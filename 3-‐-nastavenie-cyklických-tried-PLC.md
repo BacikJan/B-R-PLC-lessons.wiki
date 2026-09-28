@@ -39,3 +39,11 @@ V HELP-e vieme nájsť údaj "Shortest task class cycle time" pre všetky modely
 Čo je dôležité si všimnúť je zmena časov cyklických tried v záložke "Softvér". Jednotlivé časy už nie sú násobky pôvodného taktu 1 000us, ale zmenili sa na násobky taktu 800us. Takt CPU a čas cyklickej triedy sú teda pevne previazané.
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-38.png" width="850">
+
+O aký násob je cyklická trieda zväčšená nastavujem v záložke "Resources". 
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-39.png" width="450">
+
+V tejto záložke vieme nastaviť čas každej cyklickej triedy, pričom platí, že tento čas je vždy násobok základného taktu, nie ľubovoľné číslo. Okrem samotného času cyklickej triedy môžeme nastaviť aj to, či chceme, a ak áno, akú veľkú toleranciu. Takto vieme nastaviť každú cyklickú triedu separátne. Po uložení sa nám zmeny automatický prenesú do okna "Softvér".
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-39.png" width="850">
