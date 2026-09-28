@@ -44,6 +44,10 @@ O aký násob je cyklická trieda zväčšená nastavujem v záložke "Resources
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-39.png" width="450">
 
-V tejto záložke vieme nastaviť čas každej cyklickej triedy, pričom platí, že tento čas je vždy násobok základného taktu, nie ľubovoľné číslo. Okrem samotného času cyklickej triedy môžeme nastaviť aj to, či chceme, a ak áno, akú veľkú toleranciu. Takto vieme nastaviť každú cyklickú triedu separátne. Po uložení sa nám zmeny automatický prenesú do okna "Softvér".
+V tejto záložke vieme nastaviť čas každej cyklickej triedy, pričom platí, že tento čas je vždy násobok základného taktu, nie ľubovoľné číslo. Okrem samotného času cyklickej triedy môžeme nastaviť aj to, či chceme, a ak áno, akú veľkú toleranciu.
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-41.png" width="880">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-40.png" width="250">
+
+ Takto vieme nastaviť každú cyklickú triedu separátne. Po uložení sa nám zmeny automatický prenesú do okna "Softvér".
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-41.png" width="550">
