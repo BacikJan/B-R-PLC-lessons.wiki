@@ -34,11 +34,11 @@ Alternatívna možnosť pripojenia sa je pomocou funkcie vyhľadávania aktívny
 
 Ak sme pripojený k PLC, ďalší krok je build nášho projektu a následný transfer do PLC. Na to slúžia ikonky BUILD, REBUILD a TRANSFER. 
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-28.png" width="750">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-28.png" width="850">
 
 Ak ešte nemáme projekt zbuildovaný, zbuildujeme ho pomocou príkazu build. Ak v projekte nemáme žiadne chyby, po úspešnom builde nám Autoamtion Studio samé ponukne možnosť nahrať projekt do PLC.
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-29.png" width="750">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-29.png" width="850">
 
 Následne už len potvrdíme transfer a projekt sa nahrá do PLC a tasky z projektu sa začnú cyklicky vykonávať.
 
