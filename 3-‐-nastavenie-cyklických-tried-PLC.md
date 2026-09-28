@@ -26,11 +26,11 @@ V tomto momente je dôležité si všimnúť jednotlivé časy vytvorených cykl
 
 Začneme nastavením "Timing", ktorá slúži na nastavenie základného CPU taktu PLC. Defaultná hodnota je nastavená 1 000us. Je to ale najnižšie hodnota? Akú hodnotu môžem nastaviť?
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-35.png" width="450">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-35.png" width="850">
 
 Na túto otázku najlepšie odpovie technická špecifikácia PLC, ktorú vieme nájsť v HELP-e.
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-36.png" width="450">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-36.png" width="850">
 
 V HELP-e vieme nájsť údaj "Shortest task class cycle time" pre všetky modely Compact-S PLC, v našom prípade je to model X20CP0483, ktorý udáva hodnotu tohto parametre 800us. Túto hodnotu môžeme použiť ako najmenší základný takt PLC pre náš projekt.
 
