@@ -6,4 +6,6 @@ Ak máme pripravenú základnú hardvérovú konfiguráciu (komunikácia + vstup
 
 ## Pripojenie sa k PLC
 
+Pre pripojenie sa PLC je potrebné otvoriť "Online Settings", ktoré sa nachádza pod záložkou "Tools"
+
 ## Build a transfer
