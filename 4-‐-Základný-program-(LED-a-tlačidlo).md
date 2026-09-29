@@ -40,3 +40,11 @@ V rámci štruktúry "Logical View" sa nachádzajú a 2 súbory, ktoré majú ro
 
 * Global.typ - definícia štrukturovaných premenných, ktoré sú platné v rámci celého projektu
 * Global.var - vytváranie globálnych premenných, ktoré sú platné v rámci celého projektu
+
+Ako prvé si vytvoríme dve lokálne premenné, otvoríme si súbor Variables.var a pomocou kontextového menu si vytvoríme dve nové premenné.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-49.png" width="850">
+
+Názvy premenných zvolíme "LED" a "TLACIDLO", typ premenných zmeníme na BOOL a poprípade môžeme doplniť komentár, čo ktorá premenná znamená.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-50.png" width="650">
