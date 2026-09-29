@@ -66,11 +66,12 @@ Program dokončíme pridaním symbolu "COIL" a priradením premennej "LED". Tým
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-54.png" width="850">
 
 Celá logika programu je veľmi jednoduchá, pokiaľ bude premenná "TLACIDLO" v stave TRUE, tak aj premenná LED bude v stave TRUE, a naopak.
+
+## Vytvorenie nového programu v programovacom jazyku STRUCTURED TEXT
+
 Keďže okrem programovacieho jazyka "LADDER" budeme pracovať aj s programovacím jazykom "STRUCTURED TEXT", musíme vytvoriť nový program .st, presunúť ho do prvej cyklickej triedy, a následne napísať samotný kód.
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-55.png" width="1050">
-
-## Vytvorenie nového programu v programovacom jazyku STRUCTURED TEXT
 
 Pri vytváraní nového programu postupujeme presne rovnako ako v predchádzajúcom kroku. Vo finále by sme mali mať pripravený nový program "PROGRAM_1_ST". Štruktúra programu je rovnaká ako v predchádzajúcom prípade ale programy Cyclic, Init a Exit sa líšia koncovkou ".st".
 
