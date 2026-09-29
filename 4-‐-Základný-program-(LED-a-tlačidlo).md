@@ -34,9 +34,9 @@ Keď máme program priradený nami zvolenej cyklickej triede, pozrime sa bližš
 * Types.typ - slúži na vytváranie definícii štruktúrovaných premenných
 * Variables.var - slúži na vytváranie lokálnych premenných k danému programu
 
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-48.png" width="300">
+
 V rámci štruktúry "Logical View" sa nachádzajú a 2 súbory, ktoré majú rovnaké koncovky ako Types a Variables v našom programe.
 
 * Global.typ - definícia štrukturovaných premenných, ktoré sú platné v rámci celého projektu
 * Global.var - vytváranie globálnych premenných, ktoré sú platné v rámci celého projektu
-
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-48.png" width="300">
