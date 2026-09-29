@@ -48,3 +48,20 @@ Ako prvé si vytvoríme dve lokálne premenné, otvoríme si súbor Variables.va
 Názvy premenných zvolíme "LED" a "TLACIDLO", typ premenných zmeníme na BOOL a poprípade môžeme doplniť komentár, čo ktorá premenná znamená.
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-50.png" width="850">
+
+Samotný kód budeme vytvárať v "Cyclic.ld", ktorý si otvoríme. Následne sa nám zobrazí okno, do ktorého budeme kód zapisovať. V hornej časti sa nachádza palete jednotlivých symbolov, ktorými vytvárame program.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-51.png" width="850">
+
+Po pridaní nového symbolu (CONTACT) sa nad ním objaví okienko na zadanie premennej, ktorá bude som symbolom prepojená.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-52.png" width="850">
+
+Premennú môžeme priamo zapísať ako text alebo pomocou dvojkliku vyvoláme okno, v ktorom si premennú vieme nájsť. V tomto prípade je to lokálna premenná "LED", ktorú sme vytvorili v predchádzajúcom kroku.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-53.png" width="350">
+
+Program dokončíme pridaním symbolu "COIL" a priradením premennej "TLACIDLO". Týmto máme prvý jednoduchý program vytvorený.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-54.png" width="350">
+
