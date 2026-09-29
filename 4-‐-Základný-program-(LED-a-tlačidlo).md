@@ -70,6 +70,8 @@ Keďže okrem programovacieho jazyka "LADDER" budeme pracovať aj s programovac�
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-55.png" width="1050">
 
+## Vytvorenie nového programu v programovacom jazyku STRUCTURED TEXT
+
 Pri vytváraní nového programu postupujeme presne rovnako ako v predchádzajúcom kroku. Vo finále by sme mali mať pripravený nový program "PROGRAM_1_ST". Štruktúra programu je rovnaká ako v predchádzajúcom prípade ale programy Cyclic, Init a Exit sa líšia koncovkou ".st".
 
 * Cyclic.st - časť kódu, ktorá sa vykonáva cyklicky, náš hlavný kód
