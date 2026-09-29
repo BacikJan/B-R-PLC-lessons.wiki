@@ -82,3 +82,13 @@ Rovnako ako v predošlom prípade si otvoríme "Variables.var" a vytvoríme si r
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-56.png" width="850">
 
+Logika programu je rovnaká, hodnota premennej LED kopíruje hodnotu premennej TLACIDLO, preto je výsledný program veľmi jednoduchý.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-57.png" width="850">
+
+Rovnaká logika sa dá ale zapísať aj iným spôsobom pre IF. Pre demonštráciu toho, že rovnaká logika sa dá zapísať rôznymi spôsobmi môžeme vytvoriť alternatívny kód pomocou IF. Zároveň si môžeme ukázať komentovanie textu, poprípade nepotrebnej časti kódu pomocou "//".
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-58.png" width="850">
+
+V tomto kroku máme vytvorené logicky rovnaké programy, jeden v LADDER, druhý v STRUCTURED TEXT, ktoré v ďalšej kapitole nahráme do PLC a vyskúšame, či fungujú rôznymi spôsobmi.
+
