@@ -78,3 +78,7 @@ Pri vytváraní nového programu postupujeme presne rovnako ako v predchádzajú
 * Types.typ - slúži na vytváranie definícii štruktúrovaných premenných
 * Variables.var - slúži na vytváranie lokálnych premenných k danému programu
 
+Rovnako ako v predošlom prípade si otvoríme "Variables.var" a vytvoríme si rovnaké dve lokálne premenné.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-56.png" width="850">
+
