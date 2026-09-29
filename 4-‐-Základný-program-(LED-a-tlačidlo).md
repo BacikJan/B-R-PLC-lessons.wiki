@@ -13,3 +13,11 @@ V hornej časti "Toolbox-u" sa nachádza filter, pomocou ktorého si vieme zobra
 Systém pridávania je rovnaký ako "Physical View". Stačí použiť drag and drop systém a vložiť "Package" na správne miesto, následne pravým klikom vyvoláme kontextové menu, a priečinok premenujeme na "Programs".
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-44.png" width="1050">
+
+Rovnakým spôsobom nájdeme aj objekt "LADDER", presunieme ho pod package "Programs" a nasledne premenujeme na "PROGRAM_1_ST". Týmto sme vytvorili prvý program, ktorý sa nachádza v našom projekte. Ako bolo spomínane v predchádzajúcej kapitole, na to, aby sa program aktívne PLC vykonával, musí byť priradený cyklickej triede. Automation Studio má v defaultnom nastavení zapnutú funkcionalitu, ktorá automaticky po vytvorení programu, priradí tento program 4. cyklickej triede. Toto si ľahko skontrolujeme návratom do "Physical View", následne okno "Softvér" a pod 4. cyklickou triedou by sme mali nájsť náš novovytvorený program.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-45.png" width="850">
+
+Program si vieme ľubovoľne presunúť do nami zvolenej cyklickej triedy. V našom prípade sme zvolili najrýchlejšiu cyklickú triedu 1.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-46.png" width="850">
