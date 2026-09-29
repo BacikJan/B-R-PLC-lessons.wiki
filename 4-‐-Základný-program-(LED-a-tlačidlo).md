@@ -59,7 +59,7 @@ Po pridaní nového symbolu (CONTACT) sa nad ním objaví okienko na zadanie pre
 
 Premennú môžeme priamo zapísať ako text alebo pomocou dvojkliku vyvoláme okno, v ktorom si premennú vieme nájsť. V tomto prípade je to lokálna premenná "LED", ktorú sme vytvorili v predchádzajúcom kroku.
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-53.png" width="350">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-53.png" width="400">
 
 Program dokončíme pridaním symbolu "COIL" a priradením premennej "LED". Týmto máme prvý jednoduchý program vytvorený.
 
