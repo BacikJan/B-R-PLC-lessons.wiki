@@ -2,7 +2,7 @@
 
 ## Vytvorenie nového programu v programovacom jazyku LADDER
 
-Všetky programy, knižnice a logické objekty spravuje záložka "Logical View". Ak sa preklikneme na túto záložku, pravé okno "Toolbox" zmení svoju ponuku a ukáže nám všetky logické objekty, ktoré môžeme vytvoriť v rámci "Logical View". Medzi týmito položkami sa nachádzajú aj samotné objekty "Programs".
+Všetky programy, knižnice a logické objekty spravuje záložka "Logical View". Ak sa preklikneme na túto záložku, pravé okno "Toolbox" zmení svoju ponuku a ukáže nám všetky logické objekty, ktoré môžeme vytvoriť v rámci "Logical View". Medzi týmito položkami sa nachádzajú aj samotné objekty "Program".
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-42.png" width="1050">
 
