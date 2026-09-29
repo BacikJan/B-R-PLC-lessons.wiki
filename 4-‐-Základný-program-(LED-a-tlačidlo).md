@@ -47,4 +47,4 @@ Ako prvé si vytvoríme dve lokálne premenné, otvoríme si súbor Variables.va
 
 Názvy premenných zvolíme "LED" a "TLACIDLO", typ premenných zmeníme na BOOL a poprípade môžeme doplniť komentár, čo ktorá premenná znamená.
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-50.png" width="650">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-50.png" width="750">
