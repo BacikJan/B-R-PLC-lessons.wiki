@@ -39,4 +39,4 @@ V rámci štruktúry "Logical View" sa nachádzajú a 2 súbory, ktoré majú ro
 * Global.typ - definícia štrukturovaných premenných, ktoré sú platné v rámci celého projektu
 * Global.var - vytváranie globálnych premenných, ktoré sú platné v rámci celého projektu
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-48.png" width="350">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-48.png" width="300">
