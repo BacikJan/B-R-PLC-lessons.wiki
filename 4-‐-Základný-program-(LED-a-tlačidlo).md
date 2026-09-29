@@ -63,5 +63,5 @@ Premennú môžeme priamo zapísať ako text alebo pomocou dvojkliku vyvoláme o
 
 Program dokončíme pridaním symbolu "COIL" a priradením premennej "TLACIDLO". Týmto máme prvý jednoduchý program vytvorený.
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-54.png" width="350">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-54.png" width="850">
 
