@@ -8,7 +8,7 @@ Všetky programy, knižnice a logické objekty spravuje záložka "Logical View"
 
 V hornej časti "Toolbox-u" sa nachádza filter, pomocou ktorého si vieme zobraziť iba jednotlivú skupinu súvisiacich projektov. Ešte pred vytvorením nového projektu si vytvoríme "Package", ktorý si nazveme "Programs". V tomto priečinku budeme vytvárať všetky naše programy.
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-43.png" width="450">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-43.png" width="250">
 
 Systém pridávania je rovnaký ako "Physical View". Stačí použiť drag and drop systém a vložiť "Package" na správne miesto, následne pravým klikom vyvoláme kontextové menu, a priečinok premenujeme na "Programs".
 
