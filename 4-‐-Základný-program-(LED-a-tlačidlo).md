@@ -25,3 +25,16 @@ Automation Studio má v defaultnom nastavení zapnutú funkcionalitu, ktorá aut
 Program si vieme ľubovoľne presunúť do nami zvolenej cyklickej triedy. V našom prípade sme zvolili najrýchlejšiu cyklickú triedu 1.
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-47.png" width="850">
+
+Keď máme program priradený nami zvolenej cyklickej triede, pozrime sa bližšie na štruktúru programu.
+
+* Cyclic.ld - časť kódu, ktorá sa vykonáva cyklicky, náš hlavný kód
+* Init.ld - časť kódu, ktorá sa vykoná raz a ako prvá po nábehu PLC
+* Exit.ld - časť kódu, ktorá  sa vykoná raz pri vypnutí PLC
+* Types.typ - slúži na vytváranie definícii štruktúrovaných premenných
+* Variables.var - slúži na vytváranie lokálnych premenných k danému programu
+
+V rámci štruktúry "Logical View" sa nachádzajú a 2 súbory, ktoré majú rovnaké koncovky ako Types a Variables v našom programe.
+
+* Global.typ - definícia štrukturovaných premenných, ktoré sú platné v rámci celého projektu
+* Global.var - vytváranie globálnych premenných, ktoré sú platné v rámci celého projektu
