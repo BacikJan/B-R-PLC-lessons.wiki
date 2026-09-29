@@ -86,7 +86,7 @@ Logika programu je rovnaká, hodnota premennej LED kopíruje hodnotu premennej T
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-57.png" width="850">
 
-Rovnaká logika sa dá ale zapísať aj iným spôsobom pre IF. Pre demonštráciu toho, že rovnaká logika sa dá zapísať rôznymi spôsobmi môžeme vytvoriť alternatívny kód pomocou IF. Zároveň si môžeme ukázať komentovanie textu, poprípade nepotrebnej časti kódu pomocou "//".
+Rovnaká logika sa dá ale zapísať aj iným spôsobom. Pre demonštráciu toho, že rovnaká logika sa dá zapísať rôznymi spôsobmi môžeme vytvoriť alternatívny kód pomocou IF. Zároveň si môžeme ukázať komentovanie textu, poprípade nepotrebnej časti kódu, pomocou "//".
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-58.png" width="850">
 
