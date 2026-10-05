@@ -52,5 +52,37 @@ Rovnako ako v karte "IO Mapping" môžeme aj v tomto prípade premenné "forcnú
 
 Tu je dôležité zdôrazniť rozdiel, že forcing premenných vs vstupov/výstupov priamo na HW karte sa líši. HW vstup/výstup sa forcne natvrdo, to znamená, že ignoruje hodnotu procesných premenných z programu. Ak ale forcujeme procesnú premennú, tak hoc vieme zmeniť jej hodnotu, program nám ju môže prepísať hneď po jej zmene. Môžeme si to všimnúť aj na našom príklade. Ak zmeníme hodnotu premennej TLAČIDLO, zmení sa hodnota premennej LED. Ale ak to urobíme opačne a zmeníme hodnotu premennej LED, tak si môžeme všimnúť, že program nám ju hneď späť prepíše na hodnotu premennej TLAČIDLO. Je to tým, že program beží v PLC ďalej a našu hodnotu hneď v ďalšom kroku prepíše. Preto týmto spôsobom v okne watch vieme v podstate riadiť iba vstupné procesné premenné.
 
+Ďalším užitočným nástrojom pre ST programy je Debugger. Ten nám umožňuje krokovať program. Zapína sa v rámci monitor režimu ikonou Debugger.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-70.png" width="850">
+
+Ak chceme pridať breakpoint, musíme označiť malý trojuholníček na konkrétnom riadku kódu, kde chceme program zastaviť ak sa tam dostane. V prípade, že sa program dostane na nami zvolený riadok, program sa zastaví, vysvieti sa na žlto a následne vieme program krokovať alebo pustiť pomocou tlačidiel v hornej lište.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-71.png" width="850">
+
+## Trace
+
+Monitor a watch sú dobré pre debuggovanie pomalých procesov. Ale ak sa nám premenné veľmi rýchlo menia, tak neviem zachytiť ich priebeh iba voľným okom v rámci watch okna. Ak ale chceme zachytiť priebeh premennej v čase, napríklad rýchle stláčanie tlačidla za sebou, musíme využiť nástroj "Trace". Trace okno si otvoríme vyvolaním kontextového menu priamo v programe.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-72.png" width="850">
+
+V Trace okne si vytvoríme nový trace cez kontextové menu.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-73.png" width="850">
+
+Premennú, ktorú chceme sledovať pridáme znova cez kontextové menu voľbou Insert New Variable, zvolíme si premennú LED z ST programu.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-74.png" width="850">
+
+Následne si Trace nainštalujeme ikonkou hore, po inštalácii sa Trace automatický spustí.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-75.png" width="850">
+
+Keď chceme zastaviť cyklický zber priebehu dát, zvolíme tlačidlo "STOP", trace sa zastaví a následne si vieme zobraziť dáta pomocou tlačidla "SHOW TARGET DATA". Ak by sme chceli trace spustiť znova, k tomuto účelu slúži tlačidlo "START".
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-76.png" width="850">
+
+Týmto spôsobom si vieme zobratí priebeh rýchlych zmien nami sledovanej premennej. Veľkosť bufferu vieme zmeniť pomocou Properties. Tu je dôležité ale zdôrazniť, že veľkosť okna musíme zmeniť ešte pred inštaláciu Trace do PLC. Ak už je nainštalovaný, musíme ho prv odinštalovať, zmeniť veľkosť okna, a následne ho nainštalovať znova.
+
 
 
