@@ -26,9 +26,23 @@ Následne fyzicky pripojíme k PLC tlačidlo a LED, nahráme program, a ak sme p
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-64.png" width="850">
 
-Demonštrovať si monitor môžeme priamo na karte, kde sme nastavovali digitálny výstup. Ako si môžeme všimnúť, zmenili sa nám farby v Automation Studio ale hlavne, pri stláčaní tlačidla vidíme ako sa nám mení hodnota premennej spriahnutej s digitálnym výstupom.
+Demonštrovať si monitor môžeme priamo na karte, kde sme nastavovali digitálny výstup. Ako si môžeme všimnúť, zmenili sa nám farby v Automation Studio ale hlavne, pri stláčaní tlačidla vidíme ako sa nám mení hodnota premennej spriahnutej s digitálnym výstupom, premennej LED.
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-63.png" width="850">
+
+Okrem samotného sledovania stavu premenných monitor umožňuje aj ich ovládanie. Prepísanie aktuálnej hodnoty premennej užívateľom sa tiež nazýva "forcovanie". V stĺpci "ForceActivated Value" si vyberiete hodnotu, ktorú chcete zapísať do daného registra a následne zaškrtnutím checkboxu v stĺpci "ForceActivated" prevezmete kontrolu nad digitálnym výstupom. V tomto prípade bude LED svietiť neprežrite bez ohľadu na stlačenie tlačidla a to dovtedy, kým nezmeníte hodnotu "ForceActivated Value" z TRUE na FALSE (LED ostane trvale vypnutá bez ohľadu na stav tlačidla) alebo vypnete samotné forcovanie odškrtnutím checkboxu "ForceActivated", čím zrušíte samotný forcovací mód.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-65.png" width="850">
+
+Samotný debugger potrebujeme prv povoliť v rámci našej konfigurácie. Otvoríme si okno "Configuration" (physical view, PLC, pravý klik) a v záložke "System" aktivujeme debugger.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-67.png" width="850">
+
+Zároveň musíme povoliť OPC UA, aby sme mohli využívať plnohodnotne monitor aj v rámci Ladder programov, ak to tak neurobíme, po zapnutí monitora v Ladder programe uvidíme túto chybu.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-66.png" width="850">
+
+
 
 
 
