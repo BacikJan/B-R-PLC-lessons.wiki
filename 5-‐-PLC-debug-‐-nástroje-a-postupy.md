@@ -42,7 +42,15 @@ Zároveň musíme povoliť OPC UA, aby sme mohli využívať plnohodnotne monito
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-66.png" width="850">
 
+Pre monitor mód využijem program vytvorený v ST. Akonáhle zapneme monitor, na pravej strane sa nám otvorí okno "Watch". Do neho môžeme jednotlivé premenné vložiť buď systémom drag and drop priamo z programu alebo cez kontextové menu "Insert Variable ...".
 
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-68.png" width="850">
+
+Rovnako ako v karte "IO Mapping" môžeme aj v tomto prípade premenné "forcnúť" priamo z watchu. Stačí označiť hodnotu premennej a prepísať ju na požadovanú hodnotu.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-69.png" width="850">
+
+Tu je dôležité zdôrazniť rozdiel, že forcing premenných vs vstupov/výstupov priamo na HW karte sa líši. HW vstup/výstup sa forcne natvrdo, to znamená, že ignoruje hodnotu procesných premenných z programu. Ak ale forcujeme procesnú premennú, tak hoc vieme zmeniť jej hodnotu, program nám ju môže prepísať hneď po jej zmene. Môžeme si to všimnúť aj na našom príklade. Ak zmeníme hodnotu premennej TLAČIDLO, zmení sa hodnota premennej LED. Ale ak to urobíme opačne a zmeníme hodnotu premennej LED, tak si môžeme všimnúť, že program nám ju hneď späť prepíše na hodnotu premennej TLAČIDLO. Je to tým, že program beží v PLC ďalej a našu hodnotu hneď v ďalšom kroku prepíše. Preto týmto spôsobom v okne watch vieme v podstate riadiť iba vstupné procesné premenné.
 
 
 
