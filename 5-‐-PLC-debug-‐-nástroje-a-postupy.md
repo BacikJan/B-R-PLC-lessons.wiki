@@ -46,7 +46,7 @@ Zároveň musíme povoliť OPC UA, aby sme mohli využívať plnohodnotne monito
 
 V prvom kroku je potrebné nainštalovať si technologický balíček "OpcUaCs", ak ešte nebol nainštalovaný. K inštalácii sa dostaneme cez Tools, Upgrades..
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-77.png" width="350">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-77.png" width="250">
 
 Vyhľadáme si balíček a nainštalujeme.
 
@@ -54,12 +54,36 @@ Vyhľadáme si balíček a nainštalujeme.
 
 Po jeho inštalácii vieme tento balíček zahrnúť do runtime nášho PLC cez Procejt, Change runtime versions.., kde si zvolíme verziu podľa základného Automation Runtime.
 
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-79.png" width="250">
+
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-80.png" width="650">
 
+Ďalšie zmeny sa týkajú už našej konkrétnej konfigurácie, preto sa preklikneme do "Configuration View", kde musíme pridať položku "Connectivity" pod priečinok s názvom PLC.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-81.png" width="1050">
+
+Následne do vzniknutého priečinka OpcUaCs pridáme položku "Client/Server Configuration", ktorú otvoríme a povolíme OPC/UA.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-82.png" width="1050">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-83.png" width="250">
+
+Posledný krok je pridanie užívateľa, pokračujeme v okne Configuration View a pod priečinok "UserRoleSystem" pridáme položku "User".
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-84.png" width="1050">
+
+Tú si otvoríme a už iba pridáme užívateľovi rolu "BR Engineer".
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-86.png" width="450">
 
 ## Prihlásenie do UPC/UA
 
-Pre monitor mód využijem program vytvorený v ST. Akonáhle zapneme monitor, na pravej strane sa nám otvorí okno "Watch". Do neho môžeme jednotlivé premenné vložiť buď systémom drag and drop priamo z programu alebo cez kontextové menu "Insert Variable ...".
+Následne po všetkých týchto krokoch sa nám po zapnutí Monitor módu zobrazí prihlasovacie okno, kde zadáme meno "User", čo je meno používateľa, ktoré sme vytvorili v prechádzajúcom kroku. Toto meno je default, nakoľko sme ho nemenili. V prípade potreby si meno a heslo užívateľa vieme nastaviť.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-85.png" width="450">
+
+## Monitor ST
+
+Pre monitor mód využijem program vytvorený v ST. Pre program v ST nie sú vyššie uvedené kroky potrebné. Akonáhle zapneme monitor, na pravej strane sa nám otvorí okno "Watch". Do neho môžeme jednotlivé premenné vložiť buď systémom drag and drop priamo z programu alebo cez kontextové menu "Insert Variable ...".
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-68.png" width="850">
 
