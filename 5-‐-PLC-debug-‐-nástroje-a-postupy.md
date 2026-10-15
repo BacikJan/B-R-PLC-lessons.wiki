@@ -42,6 +42,23 @@ Zároveň musíme povoliť OPC UA, aby sme mohli využívať plnohodnotne monito
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-66.png" width="850">
 
+## Nastavenie OPC/UA
+
+V prvom kroku je potrebné nainštalovať si technologický balíček "OpcUaCs", ak ešte nebol nainštalovaný. K inštalácii sa dostaneme cez Tools, Upgrades..
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-77.png" width="350">
+
+Vyhľadáme si balíček a nainštalujeme.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-78.png" width="750">
+
+Po jeho inštalácii vieme tento balíček zahrnúť do runtime nášho PLC cez Procejt, Change runtime versions.., kde si zvolíme verziu podľa základného Automation Runtime.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-80.png" width="650">
+
+
+## Prihlásenie do UPC/UA
+
 Pre monitor mód využijem program vytvorený v ST. Akonáhle zapneme monitor, na pravej strane sa nám otvorí okno "Watch". Do neho môžeme jednotlivé premenné vložiť buď systémom drag and drop priamo z programu alebo cez kontextové menu "Insert Variable ...".
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-68.png" width="850">
