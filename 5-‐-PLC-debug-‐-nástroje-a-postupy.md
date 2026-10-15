@@ -65,7 +65,7 @@ Po jeho inštalácii vieme tento balíček zahrnúť do runtime nášho PLC cez 
 Následne do vzniknutého priečinka OpcUaCs pridáme položku "Client/Server Configuration", ktorú otvoríme a povolíme OPC/UA.
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-82.png" width="1050">
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-83.png" width="250">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-83.png" width="650">
 
 Posledný krok je pridanie užívateľa, pokračujeme v okne Configuration View a pod priečinok "UserRoleSystem" pridáme položku "User".
 
@@ -79,7 +79,7 @@ Tú si otvoríme a už iba pridáme užívateľovi rolu "BR Engineer".
 
 Následne po všetkých týchto krokoch sa nám po zapnutí Monitor módu zobrazí prihlasovacie okno, kde zadáme meno "User", čo je meno používateľa, ktoré sme vytvorili v prechádzajúcom kroku. Toto meno je default, nakoľko sme ho nemenili. V prípade potreby si meno a heslo užívateľa vieme nastaviť.
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-85.png" width="450">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-85.png" width="650">
 
 ## Monitor ST
 
