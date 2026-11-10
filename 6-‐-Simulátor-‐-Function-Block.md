@@ -19,6 +19,14 @@ Pri tejto HW konfigurácii nemeníme default IP adresu, ktorá je nastavená na 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-90.png" width="850">
 
 Keďže sa jedná o novú konfiguráciu, jednotlivé programy si musíme manuálne priradiť do požadovaných cyklických tried.
+Zároveň je potrebné povoliť OPC UA (Connectivity je automaticky pridané) a vytvoriť nového User-a ako pri klasickom PLC.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-91.png" width="850">
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-92.png" width="850">
+
+Týmto je simulované PLC pripravené na používanie, stačí už iba rebuild a transfer programov. 
+
 
 
 
