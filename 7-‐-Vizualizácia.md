@@ -1,6 +1,6 @@
 # Automation Studio 6.7
 
-## Vizualizácia
+## Vizualizácia - nastavenia mappView
 
 V prvom kroku je potrebné si nainštalovať mappView technologický balíček pomocou Tools -> Upgrades...
 
@@ -21,3 +21,22 @@ Potvrdíme default nastavenie pomocou tlačidla Finish.
 A skontrolujeme pridanie mappView do nášho projektu.
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-102.png" width="250">
+
+Dokončenie základného setupu vizualizácie dokončíme pridaním "mapp View Configuration" objektu pod mapView v rámci "Configuration view"
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-103.png" width="1050">
+
+a následne po jeho otvorení zmeníme protokol z HTTPS na HTTP a Startup User z force login na anonymous token.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-104.png" width="750">
+
+Projekt uložíme, rebuildneme a transferneme do nášho PLC/simulátora.
+
+V prípade ak otvárame vizualizáciu na simulátore, vizualizáciu načítame v browseri pomocou http://localhost:81/index.html. Ak nám vizualizácia beží na PLC, namiesto localhost musíme zadať IP adresu PLC, napr. http://10.10.10.11:81/index.html.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-105.png" width="1050">
+
+Ak sme všetko správne nastavili, po zadaní adresy by sme mali vidieť logo B&R a následne základnú prázdnu stránku.
+
+## Vizualizácia - základné princípy - tlačidlo a LED
+
