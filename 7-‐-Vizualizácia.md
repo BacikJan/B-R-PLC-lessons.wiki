@@ -36,7 +36,7 @@ V prípade ak otvárame vizualizáciu na simulátore, vizualizáciu načítame v
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-105.png" width="1050">
 
-Ak sme všetko správne nastavili, po zadaní adresy by sme mali vidieť logo B&R a následne základnú prázdnu stránku.
+Ak sme všetko správne nastavili, po zadaní adresy by sme mali vidieť logo B&R a následne základnú prázdnu stránku s textom "mapp View content".
 
 ## Vizualizácia - základné princípy - tlačidlo a LED
 
