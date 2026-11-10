@@ -8,7 +8,7 @@ Simulátor (Standard PC) si pridáme ako novú HW konfiguráciu už známym spô
 
 Z ponuky zvolíme "Standard PC".
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-88.png" width="850">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-88.png" width="350">
 
 Následne sa nám vytvorí nová HW konfigurácia, ktorej grafická reprezentácia znázorňuje skicu notebooku. Dôležité je po vytvorení konfigurácie povoliť všetky firewalls a iné obmedzenia operačného systému a antivírusovej ochrany. Ak je všetko v poriadku, simulované PLC by malo byť okamžite v RUN-e.
 
