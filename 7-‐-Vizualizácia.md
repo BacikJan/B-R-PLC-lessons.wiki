@@ -65,4 +65,7 @@ Napravo sa nachádza Toolbox, kde si môžeme vybrať jednotlivé dostupné widg
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-111.png" width="950">
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-112.png" width="950">
 
+## Vizualizácia - nastavenie tlačidla
+
+## Vizualizácia - nastavenie LED
 
