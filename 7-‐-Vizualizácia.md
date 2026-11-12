@@ -82,12 +82,12 @@ Dvojklik na "MouseDown", keďže budeme chcieť, aby LED svietila, kým držíme
 
 Vyberieme novú pridanú udalosť a následne v okne "Properties" klikneme na tri bodky v kolonke RefId a vyberieme si premennú, ktorú chceme priradiť (TLAČIDLO).
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-117.png" width="950">
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-118.png" width="950">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-117.png" width="1050">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-118.png" width="1050">
 
 Nakoniec už iba zvolíme method a z ponuky vyberieme "SetValueBool". Následne môžeme celé binding okno zavrieť.
 
-<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-119.png" width="950">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-119.png" width="1050">
 
 ## Vizualizácia - nastavenie LED
 
