@@ -85,9 +85,10 @@ Vyberieme novú pridanú udalosť a následne v okne "Properties" klikneme na tr
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-117.png" width="1050">
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-118.png" width="1050">
 
-Nakoniec už iba zvolíme method a z ponuky vyberieme "SetValueBool". Následne môžeme celé binding okno zavrieť.
+Nakoniec už iba zvolíme method a z ponuky vyberieme "SetValueBool" a zmeníme static hodnotu na true - nakoľko chceme premennú nastaviť na logickú jednotku. Následne môžeme celé binding okno zavrieť.
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-119.png" width="1050">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-1121.png" width="750">
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-120.png" width="750">
 
 
