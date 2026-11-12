@@ -89,5 +89,6 @@ Nakoniec už iba zvolíme method a z ponuky vyberieme "SetValueBool". Následne 
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-119.png" width="1050">
 
+
 ## Vizualizácia - nastavenie LED
 
