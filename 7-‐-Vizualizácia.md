@@ -87,5 +87,7 @@ Vyberieme novú pridanú udalosť a následne v okne "Properties" klikneme na tr
 
 Nakoniec už iba zvolíme method a z ponuky vyberieme "SetValueBool". Následne môžeme celé binding okno zavrieť.
 
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-119.png" width="950">
+
 ## Vizualizácia - nastavenie LED
 
