@@ -55,3 +55,9 @@ Posledny krok je pridanie DefaultView do OpcUaCs priečinka, čo vytvorí súbor
 Tento súbor slúži na to, aby sme si v ňom definovali tie premenné, ktoré chceme aby OPC UA komunikovalo do wer servera vizualizácie. Na to, aby sme vo vizualizácii premenné videli a mohli používať, musíme každú jednu premennú označiť a zapnúť Enable Tag. Pre náš príklad si vyberieme premenné TLAČIDLO a LED z programu LADDER 1.
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-109.png" width="850">
+
+Keď to máme takto pripravené, môžeme vytvoriť obsah, tlačidlo a LED. Vrátime sa do "Logical view" a nájdeme si pod mappView súbor "content_0.content", ktorý otvoríme.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-110.png" width="1050">
+
+
