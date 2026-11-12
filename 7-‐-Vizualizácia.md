@@ -85,12 +85,15 @@ Vyberieme novú pridanú udalosť a následne v okne "Properties" klikneme na tr
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-117.png" width="1050">
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-118.png" width="1050">
 
-Nakoniec už iba zvolíme method a z ponuky vyberieme "SetValueBool" a zmeníme static hodnotu na true - nakoľko chceme premennú nastaviť na logickú jednotku. Následne môžeme celé binding okno zavrieť.
+Nakoniec už iba zvolíme method a z ponuky vyberieme "SetValueBool" a zmeníme static hodnotu na true - nakoľko chceme premennú nastaviť na logickú jednotku.
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-119.png" width="1050">
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-121.png" width="1050">
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-120.png" width="750">
 
+Týmto krokom sme nastavili to, že keď stlačíme naše tlačidlo, nastaví sa premenná TLAČIDLO na hodnotu true. Problém ale je, že aktuálne nemáme mechanizmus, ktorý by nám túto premennú resetol. Musíme teda pridať nový Event Binding, tentokrát na MouseUp, priradiť rovnakú premennú akurát na konci nechať hodnotu static na false - chceme premennú resetovať. Výsledný binding vyzerá takto.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-122.png" width="1050">
 
 ## Vizualizácia - nastavenie LED
 
