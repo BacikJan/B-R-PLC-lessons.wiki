@@ -40,3 +40,12 @@ Ak sme všetko správne nastavili, po zadaní adresy by sme mali vidieť logo B&
 
 ## Vizualizácia - základné princípy - tlačidlo a LED
 
+Ešte pred vytvorením jednotlivých vizuálnych komponentov musíme dokončiť nastavenia OPC UA servera, vrátime sa do Configuration view a otvoríme si v priečinku Connectivity UaCsConfig.uacfg a po jeho otvorení zmeníme zobrazenia na advanced.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-106.png" width="950">
+
+a zmeniť Authentication Methods - Anonymous na Enable a pridat do Authorization User Role 1.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-107.png" width="850">
+
+
