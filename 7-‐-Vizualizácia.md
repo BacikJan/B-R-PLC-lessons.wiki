@@ -67,5 +67,25 @@ Napravo sa nachádza Toolbox, kde si môžeme vybrať jednotlivé dostupné widg
 
 ## Vizualizácia - nastavenie tlačidla
 
+Označíme si tlačidlo. V dolnej časti Automation Studia sa nachádza panel "Properties". Tento panel sa používa na nastavovanie všetkých widgetov vo vizualizácii. Ako prvé zmeníme text tlačidla, preto musíme byť v rámci "Properties" prepnutý do záložky "Property Page", čo je ikona ozubeného kolesa. Tu vieme následne zmeniť text na tlačidle.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-113.png" width="650">
+
+V ďalšom kroku potrebujeme tlačidlu priradiť operáciu, ktorú ma vykonať. Na to sa musíme prepnúť v "Properties" na záložku "Event Pages", ikonka blesku hneď vedľa "Property Page" záložky.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-114.png" width="650">
+
+Dvojklik na "MouseDown", keďže budeme chcieť, aby LED svietila, kým držíme tlačidlo. Zobrazí sa Vám takéto binding okno. Rozkliknete pomocou malého červeného trojuholníka daný vytvorený zelený event "MouseDown" a pridáte do neho opcUa.Node action systémom drag and drop.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-115.png" width="750">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-116.png" width="750">
+
+Vyberieme novú pridanú udalosť a následne v okne "Properties" klikneme na tri bodky v kolonke RefId a vyberieme si premennú, ktorú chceme priradiť (TLAČIDLO).
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-117.png" width="950">
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-118.png" width="950">
+
+Nakoniec už iba zvolíme method a z ponuky vyberieme "SetValueBool". Následne môžeme celé binding okno zavrieť.
+
 ## Vizualizácia - nastavenie LED
 
