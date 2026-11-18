@@ -97,3 +97,20 @@ Týmto krokom sme nastavili to, že keď stlačíme naše tlačidlo, nastaví sa
 
 ## Vizualizácia - nastavenie LED
 
+Klasická LED ako widget sa v AS nenachádza. Je ju potrebné vytvoriť pomocou ImageList widgetu, ktorý dokáže zobraziť obrázky a prepínať ich pomocou riadiacej premennej. Predtým ako nastavíme ImageList, musíme do AS samotné obrázky pridať. V "Logical view" prejdeme v rámci mappView do priečinka "Media" a vpravo si dvojklikom otvoríme "Existing File".
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-123.png" width="1050">
+
+Následne si v rámci disku zvolíme všetky obrázky, ktoré chceme pridať. V našom prípade sú to rôzne farby LED diód, ktoré sú k dispozícii v rámci gitu.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-124.png" width="450">
+
+Vrátime sa naspäť na našu vizualizačnú stránku, vyberieme náš ImageList, ktorý sme si už predtým pridali a následne v "Properties" okne pridáme v záložke "imageList" zľava doprava dve naše obrázky, ktoré chceme prepínať pomocou premennej BOOL. Konkrétne LED-OFF.png a LED-BLUE.png.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-125.png" width="1050">
+
+Posledný krok je pridať riadiacu premennú. V okne "Properties" sa presunieme nižšie na Data -> selectedIndex -> Binding, vyberieme našu premennú LED a tým je spárovanie hotové.
+
+<img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-126.png" width="1050">
+
+Skontrolovať to vieme jednoducho otvorením adresy v prehliadači: pre simulátor http://localhost:81/index.html a pre PLC http://10.10.10.11:81/index.html.
