@@ -1,1 +1,1 @@
-Welcome to the B-R-PLC-lessons wiki!
+Text vo Wiki sa opiera o samotný zdrojový kód, ktorý si môžete stihnúť pomocou "**git clone https://github.com/BacikJan/B-R-PLC-lessons.git**", nepoužívajte ZIP nakoľko sa pri builde môže vyskytnúť problém s programami vytvorenými v programovacom jazyku ladder.
