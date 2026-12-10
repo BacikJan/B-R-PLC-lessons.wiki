@@ -40,7 +40,7 @@ Ak sme všetko správne nastavili, po zadaní adresy by sme mali vidieť logo B&
 
 ## Vizualizácia - základné princípy - tlačidlo a LED
 
-Ešte pred vytvorením jednotlivých vizuálnych komponentov musíme dokončiť nastavenia OPC UA servera, vrátime sa do Configuration view a otvoríme si v priečinku Connectivity UaCsConfig.uacfg a po jeho otvorení zmeníme zobrazenia na advanced.
+Ešte pred vytvorením jednotlivých vizuálnych komponentov musíme dokončiť nastavenia OPC UA servera, vrátime sa do Configuration view a otvoríme si v priečinku Connectivity UaCsConfig.uacfg a po jeho otvorení zmeníme zobrazenia na advanced. Súbor UaCsConfig.uacfg je automaticky pridaný len v rámci HW konfigurácie simulátor, pre ostatné HW konfigurácie je potrebné tento súbor pridať z pravého okna Toolbox systémom drag and drop.
 
 <img src="https://raw.githubusercontent.com/BacikJan/B-R-PLC-lessons/main/zakladny-kurz-images/obr-106.png" width="950">
 
